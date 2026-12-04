@@ -37,4 +37,4 @@ Este GitHub reúne meus projetos, estudos, um pouco da minha evoluçãom e de mi
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/mariafrant) · [mariafrant.dev@gmail.com]
+mariafrant.dev@gmail.com
