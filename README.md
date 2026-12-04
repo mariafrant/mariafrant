@@ -13,7 +13,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na FBV Wyden · Recife, Bras
 
 ## Sobre mim
 
-Sou estudante de ADS, amo gatos e tenho interesse em Análise de Dados e automação.
+Sou estudante de ADS, amo gatos, cachoros e tenho interesse em Análise de Dados e automação.
 Gosto de transformar dados bagunçados em informação útil, e vou começar a construir minha base técnica por meio de projetos práticos.
 
 Este GitHub reúne meus projetos, estudos, um pouco da minha evoluçãom e de mim.
