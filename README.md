@@ -35,7 +35,7 @@ Este GitHub reúne meus projetos, estudos, um pouco da minha evoluçãom e de mi
 
 ## Idiomas
 
-Português - *Nativo*           Inglês - *Avançado*         Espanhol - *Básico*
+Português - *Nativo*  |  Inglês - *Avançado*  |  Espanhol - *Básico*
 
 ## Contato
 
