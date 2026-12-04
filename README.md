@@ -4,6 +4,7 @@
 
 <p align="center">
 Estudante de Análise e Desenvolvimento de Sistemas na FBV Wyden · Recife, Brasil
+  Vamos nos conectar no Linkedin!
 </p>
 
 <p align="center">
