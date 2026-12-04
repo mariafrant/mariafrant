@@ -1,5 +1,7 @@
 <h1 align="center">Maria de França ✨</h1>
 
+<img src="ilustracao.png" width="300" align="right"/>
+
 <p align="center">
 Estudante de Análise e Desenvolvimento de Sistemas na FBV Wyden · Recife, Brasil
 </p>
