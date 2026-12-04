@@ -33,7 +33,9 @@ Este GitHub reúne meus projetos, estudos, um pouco da minha evoluçãom e de mi
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
-## Projetos
+## Idiomas
+
+Português - *Nativo*           Inglês - *Avançado*         Espanhol - *Básico*
 
 ## Contato
 
